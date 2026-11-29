@@ -4,7 +4,7 @@ month: 5
 title: 'Bildbeschreibung'
 description: 'Übungsprojekt zu automatisch generierten Bildbeschreibungen mit CNN-LSTM- und Attention-Architekturen.'
 gif: '/images/posts/image-captioning/attention-hero.jpg'
-colors: '#ecdfc9,#e8834a,#1f2a44'
+colors: '#f5e6d8,#e8834a,#5a2a12'
 icon: image
 category: study
 sources:
