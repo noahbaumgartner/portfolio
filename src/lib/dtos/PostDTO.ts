@@ -7,6 +7,8 @@ export type PostCategory = 'project' | 'study';
 
 export interface PostDTO {
 	slug: string;
+	/** Canonical path of the post page, `/posts/<year>/<month>/<slug>`. */
+	href: string;
 	period: string;
 	title: string;
 	description: string;

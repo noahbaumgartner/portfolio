@@ -1,10 +1,42 @@
 import type { PostDTO } from '$lib/dtos/PostDTO';
 
-type PostMetadata = Omit<PostDTO, 'slug' | 'period' | 'colors'> & {
+export type PostMetadata = Omit<PostDTO, 'slug' | 'href' | 'period' | 'colors'> & {
 	year: number;
 	month: number;
 	colors: string;
 };
+
+/**
+ * Slugs from before the URLs moved to `/posts/<year>/<month>/<slug>` with English slugs.
+ * Old links keep working through a permanent redirect.
+ */
+export const LEGACY_SLUGS: Record<string, string> = {
+	bildbeschreibung: 'image-captioning',
+	'kennzeichen-anonymisierung': 'license-plate-anonymization',
+	'semantische-suche': 'semantic-search',
+	'feuerwehr-oberriet': 'fire-department-oberriet'
+};
+
+export function postHref(slug: string, year: number, month: number): string {
+	return `/posts/${year}/${String(month).padStart(2, '0')}/${slug}`;
+}
+
+export function toPostDTO(slug: string, metadata: PostMetadata): PostDTO {
+	return {
+		slug,
+		href: postHref(slug, metadata.year, metadata.month),
+		title: metadata.title,
+		description: metadata.description,
+		icon: metadata.icon,
+		category: metadata.category,
+		period: `${new Date(metadata.year, metadata.month - 1).toLocaleString('de-DE', { month: 'long' })} ${metadata.year}`,
+		url: metadata.url || '',
+		github: metadata.github || '',
+		gif: metadata.gif || '',
+		colors: metadata.colors.split(',').map((c: string) => c.trim()),
+		sources: metadata.sources || []
+	};
+}
 
 export async function loadPosts(limit?: number): Promise<PostDTO[]> {
 	// Only the frontmatter. The `?meta` query makes these separate module instances from the
@@ -18,20 +50,7 @@ export async function loadPosts(limit?: number): Promise<PostDTO[]> {
 	const posts = Object.entries(files)
 		.map(([path, metadata]) => {
 			const slug = path.split('/').pop()?.split('.')[0] || '';
-			const post: PostDTO = {
-				slug,
-				title: metadata.title,
-				description: metadata.description,
-				icon: metadata.icon,
-				category: metadata.category,
-				period: `${new Date(metadata.year, metadata.month - 1).toLocaleString('de-DE', { month: 'long' })} ${metadata.year}`,
-				url: metadata.url,
-				github: metadata.github,
-				gif: metadata.gif,
-				colors: metadata.colors.split(',').map((c: string) => c.trim())
-			};
-
-			return { post, year: metadata.year, month: metadata.month };
+			return { post: toPostDTO(slug, metadata), year: metadata.year, month: metadata.month };
 		})
 		.sort((a, b) => {
 			if (a.year !== b.year) {

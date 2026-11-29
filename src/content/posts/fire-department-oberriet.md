@@ -4,7 +4,7 @@ month: 9
 title: 'Feuerwehr Oberriet'
 description: 'Webseite für die Feuerwehr Oberriet mit eigenem WordPress-Theme und Einsatzverwaltung.'
 url: 'https://feuerwehr-oberriet.ch/'
-gif: '/videos/posts/feuerwehr-oberriet.mp4'
+gif: '/videos/posts/fire-department-oberriet.mp4'
 colors: '#fbeaea,#f0b4b4,#960707'
 icon: flame
 category: project

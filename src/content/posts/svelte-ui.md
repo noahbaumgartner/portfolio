@@ -15,7 +15,7 @@ category: project
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-svelte-ui ist eine minimalistische, einfarbige Komponentenbibliothek für Svelte. Sie ist aus meinem <Link href="/posts/portfolio">Portfolio</Link> herausgewachsen: Dort hatte ich Buttons, Links und ein Kontextmenü zuerst direkt im Projekt gebaut, und sobald ich dieselben Bausteine in einem zweiten Projekt brauchte, wurde daraus ein eigenes Paket. Die Komponenten reichen von Formularfeldern über Dialoge bis zu Tabellen und Diagrammen. Sie wird auf <Link href="https://www.npmjs.com/package/@noahbaumgartner/svelte-ui">npm</Link> veröffentlicht, und alle Komponenten lassen sich in der <Link href="https://noahbaumgartner.github.io/svelte-ui/">Storybook-Dokumentation</Link> ausprobieren.
+svelte-ui ist eine minimalistische, einfarbige Komponentenbibliothek für Svelte. Sie ist aus meinem <Link href="/posts/2026/08/portfolio">Portfolio</Link> herausgewachsen: Dort hatte ich Buttons, Links und ein Kontextmenü zuerst direkt im Projekt gebaut, und sobald ich dieselben Bausteine in einem zweiten Projekt brauchte, wurde daraus ein eigenes Paket. Die Komponenten reichen von Formularfeldern über Dialoge bis zu Tabellen und Diagrammen. Sie wird auf <Link href="https://www.npmjs.com/package/@noahbaumgartner/svelte-ui">npm</Link> veröffentlicht, und alle Komponenten lassen sich in der <Link href="https://noahbaumgartner.github.io/svelte-ui/">Storybook-Dokumentation</Link> ausprobieren.
 
 <h1>Motivation</h1>
 
@@ -32,7 +32,7 @@ Für die Anpassung genügen CSS-Variablen auf `:root`. Die wichtigsten sind `--u
 <figcaption>Dieselben Komponenten im Standarddesign und mit Terracotta als Akzent, jeweils hell und dunkel.</figcaption>
 </figure>
 
-Das Design ist bewusst zurückhaltend: Ausser der Farbe für Fehler ist alles grau, und Farbe kommt erst durch den Akzent der Anwendung dazu. So passt die Bibliothek zum nüchternen Portfolio genauso wie zum beigen Dinoo.
+Das Design ist bewusst zurückhaltend: Ausser der Farbe für Fehler ist alles grau, und Farbe kommt erst durch den Akzent der Anwendung dazu. So passt die Bibliothek zu einem nüchternen Portfolio genauso wie zu einer farbig gestalteten Anwendung.
 
 <h1>Komponenten</h1>
 
@@ -68,7 +68,4 @@ Eine neue Version entsteht über ein GitHub-Release: Der Workflow setzt die Vers
 
 <h1>Einsatz in meinen Projekten</h1>
 
-Was ich in einem Projekt vermisse, baue ich in svelte-ui ein, und alle anderen Projekte profitieren davon.
-
-- **<Link href="/posts/portfolio">Mein Portfolio</Link>** baut auf den Komponenten auf, die Navigation, Footer, Seitenabschnitte, Vorschaukarten, Lightbox, Inhaltsverzeichnis, Hell-/Dunkel-Umschalter und die Links in den Beiträgen stammen alle aus der Bibliothek. Im Portfolio bleibt nur die Komposition, die meine Inhalte kennt.
-- **<Link href="/posts/dinoo">Dinoo</Link>** nutzt die Bibliothek besonders umfassend: Dialoge, Drawer, Tabellen, Selects und Tabs bilden die Bedienung, und das Dashboard verwendet `Stat`, `LineChart` und `BarChart`. Dazu kommen die sortierbare Liste mit Ziehgriff für die Reihenfolge von Angebot und Druckvorlage, der `NumberStepper` für die Mengen und die `ActionBar` für die Aktionsleiste bei der Bestellung.
+Was ich in einem Projekt vermisse, baue ich in svelte-ui ein, und alle anderen Projekte profitieren davon. Mein <Link href="/posts/2026/08/portfolio">Portfolio</Link> etwa baut vollständig auf den Komponenten auf: Navigation, Footer, Seitenabschnitte, Vorschaukarten, Lightbox, Inhaltsverzeichnis, Hell-/Dunkel-Umschalter und die Links in den Beiträgen stammen alle aus der Bibliothek. Im Portfolio bleibt nur die Komposition, die meine Inhalte kennt.

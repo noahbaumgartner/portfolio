@@ -89,7 +89,7 @@ Jeder Anlass hat seine eigene Datenbankdatei. Im Admin-Bereich lässt sich eine 
 
 <h1>Technik</h1>
 
-Dinoo ist ein <Link href="https://svelte.dev/docs/kit">SvelteKit</Link>-Monolith, ein einziger Prozess auf dem Server-Laptop liefert Oberfläche, Fachlogik und Druckanbindung. Gespeichert wird in <Link href="https://www.sqlite.org/">SQLite</Link> über <Link href="https://orm.drizzle.team/">Drizzle ORM</Link>, was ohne Datenbankserver auskommt, und die Anmeldung übernimmt <Link href="https://www.better-auth.com/">Better Auth</Link>. Die Oberfläche baut auf meiner eigenen Komponentenbibliothek <Link href="/posts/svelte-ui">svelte-ui</Link> auf.
+Dinoo ist ein <Link href="https://svelte.dev/docs/kit">SvelteKit</Link>-Monolith, ein einziger Prozess auf dem Server-Laptop liefert Oberfläche, Fachlogik und Druckanbindung. Gespeichert wird in <Link href="https://www.sqlite.org/">SQLite</Link> über <Link href="https://orm.drizzle.team/">Drizzle ORM</Link>, was ohne Datenbankserver auskommt, und die Anmeldung übernimmt <Link href="https://www.better-auth.com/">Better Auth</Link>. Die Oberfläche baut auf meiner eigenen Komponentenbibliothek <Link href="/posts/2026/10/svelte-ui">svelte-ui</Link> auf.
 
 Der Server-Code ist in zwei Schichten geteilt. Repositories kapseln jeden Zugriff auf die Aussenwelt, also Datenbank, Drucker und Anmeldung, und Services enthalten die Fachlogik wie «Bestellung aufgeben» (speichern und Zettel einreihen). Dadurch lassen sich die Services gegen eine echte SQLite-Datei und einen simulierten Drucker testen, der die Zettel als Text ausgibt, ohne dass Hardware nötig ist. Dasselbe nutze ich in der Entwicklung, und auch die Screenshots in diesem Beitrag stammen aus einer lokalen Instanz mit simulierten Druckern.
 

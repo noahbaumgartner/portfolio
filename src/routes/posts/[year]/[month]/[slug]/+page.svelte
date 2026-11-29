@@ -154,13 +154,13 @@
 		<Section width="full" padded={false} class="post-nav-wrapper">
 			<nav class="post-nav" aria-label="Beitragsnavigation">
 				{#if previous}
-					<Button variant="secondary" size="lg" icon={ArrowLeft} href={`/posts/${previous.slug}`}
+					<Button variant="secondary" size="lg" icon={ArrowLeft} href={previous.href}
 						>{previous.title}</Button
 					>
 				{/if}
 				{#if next}
 					<div class="post-nav-next">
-						<Button variant="secondary" size="lg" icon={ArrowRight} href={`/posts/${next.slug}`}
+						<Button variant="secondary" size="lg" icon={ArrowRight} href={next.href}
 							>{next.title}</Button
 						>
 					</div>

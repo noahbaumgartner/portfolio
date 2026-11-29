@@ -11,7 +11,7 @@ The site consists of the following pages:
 - Start (`/`): an animated hero with a short introduction, a preview of the about page and the latest posts.
 - Über mich (`/about`): introduction, work experience, hobbies and education as timelines.
 - Beiträge (`/posts`): overview of all posts, filterable by category (projects or studies) and searchable by title and description.
-- Beitrag (`/posts/[slug]`): a single post with a table of contents, sources and navigation to the previous and next post.
+- Beitrag (`/posts/[year]/[month]/[slug]`): a single post with a table of contents, sources and navigation to the previous and next post.
 - Impressum (`/imprint`): legal notice.
 
 ### Posts
@@ -46,7 +46,7 @@ src/
   content/posts/   Markdown posts
   lib/sections/    Page sections composed by the routes
   lib/services/    Post loading and sorting
-  routes/          Pages (/, /about, /posts, /posts/[slug], /imprint)
+  routes/          Pages (/, /about, /posts, /posts/[year]/[month]/[slug], /imprint)
 static/            Fonts, images and videos
 ```
 

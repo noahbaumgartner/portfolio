@@ -30,7 +30,9 @@ Posts live as Markdown files in `src/content/posts/*.md` with YAML frontmatter (
 
 - [src/lib/services/postService.ts](src/lib/services/postService.ts) — `loadPosts()` globs all posts via `import.meta.glob`, maps frontmatter into `PostDTO`, and sorts by year/month descending. This is the single source of truth for post listing/ordering logic.
 - [src/lib/dtos/PostDTO.ts](src/lib/dtos/PostDTO.ts) — shape posts are normalized into.
-- Route loaders (`src/routes/+page.ts`, `src/routes/posts/+page.ts`, `src/routes/posts/[slug]/+page.ts`) call `loadPosts()` and/or dynamically `import()` the individual post's `.md` file. The `[slug]` loader also computes `previous`/`next` post navigation from the full sorted post list.
+- Post URLs are `/posts/<year>/<month>/<slug>` (month zero-padded, e.g. `/posts/2026/08/portfolio`). The slug is the file name and is always English (`semantic-search.md`, not `semantische-suche.md`); proper names stay as they are. Static assets of a post (`static/images/posts/<slug>/…`) use English paths too. Always link posts via `post.href` (built by `postHref()`), and in Markdown with the full path.
+- Route loaders (`src/routes/+page.ts`, `src/routes/posts/+page.ts`, `src/routes/posts/[year]/[month]/[slug]/+page.ts`) call `loadPosts()` and/or dynamically `import()` the individual post's `.md` file. The post loader redirects (301) to the canonical URL if year/month don't match the frontmatter, and computes `previous`/`next` post navigation from the full sorted post list.
+- `src/routes/posts/[slug]/+server.ts` permanently redirects the old `/posts/<slug>` URLs, including the former German slugs listed in `LEGACY_SLUGS`. When renaming a post file, add the old slug there.
 - `colors` in frontmatter is a comma-separated string, parsed into an array — used for the post's accent/gradient colors.
 - Math support: `remark-math@3` (pinned, not latest — mdsvex bundles an older remark/unified internally) + `rehype-katex-svelte` (not plain `rehype-katex` — it must emit `{@html}` output so KaTeX's braces don't get parsed as Svelte template expressions). See comments in [svelte.config.js](svelte.config.js).
 

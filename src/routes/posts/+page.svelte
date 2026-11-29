@@ -107,7 +107,7 @@
 		<div class="posts-grid">
 			{#each filtered as post (post.slug)}
 				<PreviewCard
-					href={`/posts/${post.slug}`}
+					href={post.href}
 					title={post.title}
 					description={post.description}
 					meta={post.period}

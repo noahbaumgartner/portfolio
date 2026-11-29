@@ -23,7 +23,7 @@ Ich wollte eine Webseite haben, auf der sich Besucher selbst ein Bild von mir un
 
 <h1>Technischer Aufbau</h1>
 
-Die Seite basiert auf <Link href="https://svelte.dev/docs/kit/introduction">SvelteKit</Link> und ist vollständig mit TypeScript geschrieben. Sämtliche Komponenten wie Buttons, Links oder das Kontextmenü habe ich selbst entwickelt, daraus ist später die eigene Bibliothek <Link href="/posts/svelte-ui">svelte-ui</Link> entstanden. Für die Icons greife ich auf die Bibliothek <Link href="https://lucide.dev/">Lucide</Link> zurück. Die Projektbeiträge, wie diesen hier, schreibe ich in Markdown und binde sie über <Link href="https://mdsvex.pngwn.io/">mdsvex</Link> ein, wodurch ich innerhalb der Texte auch eigene Svelte-Komponenten wie diesen Link verwenden kann. Gehostet wird die Seite auf <Link href="https://vercel.com/">Vercel</Link>.
+Die Seite basiert auf <Link href="https://svelte.dev/docs/kit/introduction">SvelteKit</Link> und ist vollständig mit TypeScript geschrieben. Sämtliche Komponenten wie Buttons, Links oder das Kontextmenü habe ich selbst entwickelt, daraus ist später die eigene Bibliothek <Link href="/posts/2026/10/svelte-ui">svelte-ui</Link> entstanden. Für die Icons greife ich auf die Bibliothek <Link href="https://lucide.dev/">Lucide</Link> zurück. Die Projektbeiträge, wie diesen hier, schreibe ich in Markdown und binde sie über <Link href="https://mdsvex.pngwn.io/">mdsvex</Link> ein, wodurch ich innerhalb der Texte auch eigene Svelte-Komponenten wie diesen Link verwenden kann. Gehostet wird die Seite auf <Link href="https://vercel.com/">Vercel</Link>.
 
 <h1>Funktionen</h1>
 

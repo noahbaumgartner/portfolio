@@ -16,7 +16,7 @@
 			<div class="post-list">
 				{#each posts.slice(0, 4) as post (post.slug)}
 					<PreviewCard
-						href={`/posts/${post.slug}`}
+						href={post.href}
 						title={post.title}
 						description={post.description}
 						meta={post.period}
