@@ -16,15 +16,20 @@
 	{/if}
 	<PageHeader eyebrow={post.period} title={post.title} description={post.description}>
 		{#if post.gif}
-			<div class="post-gif" {@attach mediaLoading}>
-				<div class="post-title-glow post-title-glow--media" aria-hidden="true"></div>
-				<MediaPreview
-					src={post.gif}
-					alt={post.title}
-					playLabel="Abspielen"
-					pauseLabel="Pausieren"
-				/>
-			</div>
+			<!-- Keyed so switching posts creates a new media element (an <img>/<video> that only
+			     gets a new src keeps showing the old post's frame until the new one has loaded)
+			     and re-runs the loading attachment, so the shimmer covers the gap. -->
+			{#key post.gif}
+				<div class="post-gif" {@attach mediaLoading}>
+					<div class="post-title-glow post-title-glow--media" aria-hidden="true"></div>
+					<MediaPreview
+						src={post.gif}
+						alt={post.title}
+						playLabel="Abspielen"
+						pauseLabel="Pausieren"
+					/>
+				</div>
+			{/key}
 		{/if}
 		{#snippet footer()}
 			<div class="post-title-footer">

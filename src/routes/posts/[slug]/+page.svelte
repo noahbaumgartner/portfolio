@@ -100,6 +100,13 @@
 	}
 </script>
 
+<svelte:head>
+	<title>Noah Baumgartner | {post.title}</title>
+	<meta name="og:title" content={post.title} />
+	<meta name="description" content={post.description} />
+	<meta name="og:description" content={post.description} />
+</svelte:head>
+
 <div class="mobile-toc-sticky" style:top="{navbarHeight}px">
 	{#key post.slug}
 		<TableOfContents container={bodyEl} variant="mobile" />
@@ -117,9 +124,14 @@
 						{/key}
 					</div>
 				</aside>
-				<div class="post-body" bind:this={bodyEl} onclick={handleBodyClick}>
-					<Content />
-				</div>
+				<!-- Keyed so every post gets a fresh body element: the image effect below depends on
+				     `bodyEl` and re-runs for the new post, and the wrappers it adds by hand are thrown
+				     away together with the old post instead of lingering in Svelte-owned DOM. -->
+				{#key post.slug}
+					<div class="post-body" bind:this={bodyEl} onclick={handleBodyClick}>
+						<Content />
+					</div>
+				{/key}
 			</div>
 		</div>
 	</Section>

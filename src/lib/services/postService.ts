@@ -7,11 +7,16 @@ type PostMetadata = Omit<PostDTO, 'slug' | 'period' | 'colors'> & {
 };
 
 export async function loadPosts(limit?: number): Promise<PostDTO[]> {
-	const files = import.meta.glob('../../content/posts/*', { eager: true });
+	// Only the frontmatter. The `?meta` query makes these separate module instances from the
+	// ones the post page imports dynamically, so the bundler can drop each compiled post body
+	// here. Without it, every post's full content ends up in one chunk that every page loads.
+	const files = import.meta.glob<PostMetadata>('../../content/posts/*', {
+		query: '?meta',
+		eager: true,
+		import: 'metadata'
+	});
 	const posts = Object.entries(files)
-		.map(([path, module]) => {
-			const { metadata } = module as { metadata: PostMetadata };
-
+		.map(([path, metadata]) => {
 			const slug = path.split('/').pop()?.split('.')[0] || '';
 			const post: PostDTO = {
 				slug,
