@@ -22,7 +22,7 @@ sources:
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-Für ein Modul zu Deep Learning an der ZHAW habe ich mich als Übungsaufgabe damit beschäftigt, wie ein Modell zu einem Foto selbstständig einen passenden Satz in natürlicher Sprache generiert, ähnlich der automatischen Bildbeschreibung, wie man sie etwa von Google Fotos kennt. Verlangt war die Implementierung und der Vergleich von zwei unterschiedlichen Architekturen unter identischen Bedingungen, ergänzt um eigene Erweiterungen.
+Für ein Modul zu Deep Learning an der ZHAW habe ich mich als Übungsaufgabe damit beschäftigt, wie ein Modell zu einem Foto selbstständig einen passenden Satz in natürlicher Sprache generiert, ähnlich der automatischen Bildbeschreibung, wie man sie etwa aus Foto-Apps kennt. Verlangt war die Implementierung und der Vergleich von zwei unterschiedlichen Architekturen unter identischen Bedingungen, ergänzt um eigene Erweiterungen.
 
 <h1>Zwei Architekturen im Vergleich</h1>
 

@@ -34,6 +34,21 @@ Posts live as Markdown files in `src/content/posts/*.md` with YAML frontmatter (
 - `colors` in frontmatter is a comma-separated string, parsed into an array — used for the post's accent/gradient colors.
 - Math support: `remark-math@3` (pinned, not latest — mdsvex bundles an older remark/unified internally) + `rehype-katex-svelte` (not plain `rehype-katex` — it must emit `{@html}` output so KaTeX's braces don't get parsed as Svelte template expressions). See comments in [svelte.config.js](svelte.config.js).
 
+### Writing posts (timeless content)
+
+Posts are written once and must stay correct without later edits. The post's `year`/`month` is the implicit point of reference; the text must never depend on when it is read.
+
+- **No version numbers** of own or third-party software (`Version 0.2`, `unter 1.0`, `Svelte 5`). Exception: names of concrete things that were used and won't change in hindsight (e.g. a specific model like `YOLOv11` or a printer model).
+- **No reader-relative time words**: `jetzt`, `neu`, `heute`, `aktuell`, `derzeit`, `bisher`, `noch`, `gerade`, `mittlerweile`, `laufend`. Use absolute dates or anchor to the time of writing (`damals`, `zum Zeitpunkt dieses Beitrags`, `in dieser Arbeit`).
+- **No numbers that grow**: component/test counts, members, stars, downloads, leaderboard ranks. Drop them or anchor them in time.
+- **No roadmaps or open items**: `als Nächstes`, `geplant`, `offen sind`. An outlook is fine in the conditional (`wäre ein nächster Schritt`); a status at the time of writing must say so explicitly.
+- **No live status**: `ist live`, `wird laufend ergänzt`, `in zwei Projekten im Einsatz`, `bisher grösste`. Describe what happened (`ging im September 2026 online`).
+- **No inventory of third-party content** that the owner can change (a farm's products, an organisation's headcount). Describe what was built; examples go with `zum Start`/`etwa`.
+- **Lists stay open-ended** (`unter anderem`) instead of claiming to be complete.
+- **No self-references to the current site** (`das du dir gerade ansiehst`, `dieses Portfolio verwendet …`); link the other post instead (`<Link href="/posts/svelte-ui">`).
+- **Living state belongs in living sources**: for versions, changelogs and current features, link npm, the repository or the docs instead of restating them.
+- **Prefer stable links** (DOI, arXiv, official project homepage) over deep links into docs or product pages that move.
+
 ### Theming
 
 Single-token CSS color system: the base tokens come from `@noahbaumgartner/svelte-ui/tokens.css` (imported in `+layout.svelte`), where every color is `color-mix()` between a `--ui-base` and `--ui-ink` variable. The reset and the content width (`--content-max-width`) come from `@noahbaumgartner/svelte-ui/base.css`. [src/routes/layout.css](src/routes/layout.css) only adds the site-specific inverse tokens on top. Light/dark mode is just swapping which of `--ui-base`/`--ui-ink` is white vs. near-black — components should always consume the semantic `--color-*` tokens (`--color-bg`, `--color-surface`, `--color-text`, `--color-border`, etc.), never raw hex values.

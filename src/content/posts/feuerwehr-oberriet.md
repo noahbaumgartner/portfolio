@@ -2,7 +2,7 @@
 year: 2026
 month: 9
 title: 'Feuerwehr Oberriet'
-description: 'Neue Webseite für die Feuerwehr Oberriet mit eigenem WordPress-Theme und Einsatzverwaltung.'
+description: 'Webseite für die Feuerwehr Oberriet mit eigenem WordPress-Theme und Einsatzverwaltung.'
 url: 'https://feuerwehr-oberriet.ch/'
 gif: '/videos/posts/feuerwehr-oberriet.mp4'
 colors: '#fbeaea,#f0b4b4,#960707'
@@ -14,11 +14,11 @@ category: project
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-Die Feuerwehr Oberriet ist für rund 90 Frauen und Männer in fünf Dörfern im Einsatz, und ihre Webseite war in die Jahre gekommen. Im September 2026 habe ich sie komplett neu gebaut, mit einem eigenen WordPress-Theme, das genau das abbildet, was die Feuerwehr täglich braucht, und sich von den Verantwortlichen ohne Programmierkenntnisse pflegen lässt.
+Die Webseite der Feuerwehr Oberriet war in die Jahre gekommen, also habe ich sie komplett neu gebaut, mit einem eigenen WordPress-Theme, das genau das abbildet, was die Feuerwehr täglich braucht, und sich von den Verantwortlichen ohne Programmierkenntnisse pflegen lässt.
 
 <h1>Ausgangslage</h1>
 
-Die bisherige Seite basierte auf <Link href="https://wordpress.org/">WordPress</Link> mit dem Theme OceanWP und dem Seitenbaukasten <Link href="https://elementor.com/">Elementor</Link>. Für Einsätze, Übungen und das Kader musste vieles von Hand in Seiten gepflegt werden, was aufwändig und fehleranfällig war. Mein Ziel war eine Seite, bei der die Inhalte als strukturierte Daten vorliegen, die Feuerwehr sie selbstständig aktuell halten kann und das Design dabei konsistent bleibt.
+Die vorherige Seite basierte auf <Link href="https://wordpress.org/">WordPress</Link> mit dem Theme OceanWP und dem Seitenbaukasten <Link href="https://elementor.com/">Elementor</Link>. Für Einsätze, Übungen und das Kader musste vieles von Hand in Seiten gepflegt werden, was aufwändig und fehleranfällig war. Mein Ziel war eine Seite, bei der die Inhalte als strukturierte Daten vorliegen, die Feuerwehr sie selbstständig aktuell halten kann und das Design dabei konsistent bleibt.
 
 <h1>Umsetzung</h1>
 
@@ -39,4 +39,4 @@ Daneben gibt es eigene Blöcke für den Editor, etwa für Seitenköpfe, Linkkart
 
 <h1>Stand des Projekts</h1>
 
-Die neue Seite ist live unter <Link href="https://feuerwehr-oberriet.ch/">feuerwehr-oberriet.ch</Link> und wird laufend ergänzt. Die alte Seite habe ich als Archiv gesichert, öffentlich erreichbar ist sie nicht mehr.
+Im September 2026 ging die Seite unter <Link href="https://feuerwehr-oberriet.ch/">feuerwehr-oberriet.ch</Link> online. Die vorherige Seite habe ich beim Wechsel als Archiv gesichert und vom Netz genommen.

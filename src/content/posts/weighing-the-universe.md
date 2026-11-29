@@ -37,7 +37,7 @@ sources:
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-In meiner Vertiefungsarbeit am Centre for Artificial Intelligence der ZHAW habe ich untersucht, ob sich Kolmogorov-Arnold Networks (KANs) dazu eignen, die Parameter unseres Universums aus astronomischen Daten abzuleiten. Ausgangspunkt war eine Studie, die mit Deep Learning die Geschichte der kosmischen Reionisierung aus simulierten 21-cm-Signalen rekonstruiert<sup><a href="#source-2">2</a></sup>. Ich habe das Problem auf Weak Lensing übertragen und dabei statt einer etablierten Architektur die noch weitgehend ungetestete KAN-Architektur verwendet.
+In meiner Vertiefungsarbeit am Centre for Artificial Intelligence der ZHAW habe ich untersucht, ob sich Kolmogorov-Arnold Networks (KANs) dazu eignen, die Parameter unseres Universums aus astronomischen Daten abzuleiten. Ausgangspunkt war eine Studie, die mit Deep Learning die Geschichte der kosmischen Reionisierung aus simulierten 21-cm-Signalen rekonstruiert<sup><a href="#source-2">2</a></sup>. Ich habe das Problem auf Weak Lensing übertragen und dabei statt einer etablierten Architektur die damals noch kaum erprobte KAN-Architektur verwendet.
 
 <h1>Hintergrund</h1>
 
@@ -70,7 +70,7 @@ Verglichen wurden das Original PyKAN, EfficientKAN<sup><a href="#source-5">5</a>
 
 Über alle drei Phasen hinweg war EfficientKAN die einzige Variante, die stets an oder nahe der Spitze lag. Die als schneller beworbenen Varianten liefen zwar tatsächlich schneller, allerdings nur etwa doppelt so schnell statt der versprochenen drei- bis fünffachen Geschwindigkeit, und sie bezahlten dafür auf den analytischen Funktionen mit deutlich schlechterer Genauigkeit. KKAN und KAT kosteten fünf bis dreissig Mal mehr Trainingszeit, ohne dass sich ihr struktureller Vorteil in besserer Genauigkeit zeigte.
 
-Auf den Weak-Lensing-Karten erreichten die vollständig verbundenen Varianten ein $R^2$ von 0.84 bis 0.86. Die beste Konfiguration, EfficientKAN mit direkt auf den Score trainierter Unsicherheit, erzielte einen Challenge-Score von 10.61. Das entspricht geschätzt Rang 27 von 63 der öffentlichen Bestenliste, also solidem Mittelfeld. Da die Test-Labels der Challenge nicht öffentlich sind, wurde auf einem internen Validierungs-Split gemessen, die Platzierung ist somit eine Schätzung und keine eingereichte Wertung.
+Auf den Weak-Lensing-Karten erreichten die vollständig verbundenen Varianten ein $R^2$ von 0.84 bis 0.86. Die beste Konfiguration, EfficientKAN mit direkt auf den Score trainierter Unsicherheit, erzielte einen Challenge-Score von 10.61. Das entsprach zum Zeitpunkt der Arbeit geschätzt Rang 27 von 63 der öffentlichen Bestenliste, also solidem Mittelfeld. Da die Test-Labels der Challenge nicht öffentlich waren, wurde auf einem internen Validierungs-Split gemessen, die Platzierung ist somit eine Schätzung und keine eingereichte Wertung.
 
 <figure>
 <img src="/images/posts/weighing-the-universe/scatter.png" width="1100" height="500" alt="Streudiagramme der vorhergesagten gegen die tatsächlichen Werte von Omega_m und S8." />
@@ -107,4 +107,4 @@ $$
 
 <h1>Fazit</h1>
 
-KANs sind auf dem Weak-Lensing-Problem konkurrenzfähig, aber noch nicht klar überlegen: Mit einem Score im Mittelfeld liegen sie hinter den Gewinnern der Challenge. Ihre Stärke liegt in der transparenteren Struktur, auch wenn die Formel-Extraktion bisher nur an einem einfachen Beispiel gezeigt wurde und nicht an den eigentlichen Modellen. Das wäre der nächste Schritt, zusammen mit einem Ersatz der Ensembles durch simulationsbasierte Inferenz.
+In dieser Arbeit erwiesen sich KANs auf dem Weak-Lensing-Problem als konkurrenzfähig, aber nicht klar überlegen: Mit einem Score im Mittelfeld lagen sie hinter den Gewinnern der Challenge. Ihre Stärke liegt in der transparenteren Struktur, auch wenn die Formel-Extraktion in dieser Arbeit nur an einem einfachen Beispiel gezeigt wurde und nicht an den eigentlichen Modellen. Das wäre der nächste Schritt, zusammen mit einem Ersatz der Ensembles durch simulationsbasierte Inferenz.

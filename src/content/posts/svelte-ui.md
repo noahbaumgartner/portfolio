@@ -2,7 +2,7 @@
 year: 2026
 month: 10
 title: 'svelte-ui'
-description: 'Minimalistische Komponentenbibliothek für Svelte 5, die ich in meinem Portfolio, in Dinoo und in weiteren Projekten einsetze.'
+description: 'Minimalistische Komponentenbibliothek für Svelte, entstanden aus meinem Portfolio und gemeinsame Grundlage meiner Svelte-Projekte.'
 url: 'https://noahbaumgartner.github.io/svelte-ui/'
 github: https://github.com/noahbaumgartner/svelte-ui
 gif: '/videos/posts/svelte-ui.png'
@@ -15,7 +15,7 @@ category: project
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-svelte-ui ist eine minimalistische, einfarbige Komponentenbibliothek für Svelte 5. Sie ist aus meinem Portfolio herausgewachsen: Dort hatte ich Buttons, Links und ein Kontextmenü zuerst direkt im Projekt gebaut, und sobald ich dieselben Bausteine in einem zweiten Projekt brauchte, wurde daraus ein eigenes Paket. Heute stecken rund 60 Komponenten drin, von Formularfeldern über Dialoge bis zu Tabellen und Diagrammen. Sie wird auf <Link href="https://www.npmjs.com/package/@noahbaumgartner/svelte-ui">npm</Link> veröffentlicht, und alle Komponenten lassen sich in der <Link href="https://noahbaumgartner.github.io/svelte-ui/">Storybook-Dokumentation</Link> ausprobieren.
+svelte-ui ist eine minimalistische, einfarbige Komponentenbibliothek für Svelte. Sie ist aus meinem <Link href="/posts/portfolio">Portfolio</Link> herausgewachsen: Dort hatte ich Buttons, Links und ein Kontextmenü zuerst direkt im Projekt gebaut, und sobald ich dieselben Bausteine in einem zweiten Projekt brauchte, wurde daraus ein eigenes Paket. Die Komponenten reichen von Formularfeldern über Dialoge bis zu Tabellen und Diagrammen. Sie wird auf <Link href="https://www.npmjs.com/package/@noahbaumgartner/svelte-ui">npm</Link> veröffentlicht, und alle Komponenten lassen sich in der <Link href="https://noahbaumgartner.github.io/svelte-ui/">Storybook-Dokumentation</Link> ausprobieren.
 
 <h1>Motivation</h1>
 
@@ -23,7 +23,7 @@ Ich wollte eine Bibliothek, die ohne Konfiguration gut aussieht, sich mit wenige
 
 <h1>Theming</h1>
 
-Das Design besteht aus zwei Farben, einer Grundfarbe für die Seite und einer Tintenfarbe für den Text. Alle anderen Töne wie Rahmen, Flächen, Hover-Zustände und gedämpfter Text entstehen daraus mit `color-mix()`. Der Dunkelmodus vertauscht einfach, welche der beiden Farben hell und welche dunkel ist. Er folgt standardmässig `prefers-color-scheme` und lässt sich mit einem `data-theme`-Attribut auf dem `html`-Element erzwingen, so wie es auch mein Portfolio macht.
+Das Design besteht aus zwei Farben, einer Grundfarbe für die Seite und einer Tintenfarbe für den Text. Alle anderen Töne wie Rahmen, Flächen, Hover-Zustände und gedämpfter Text entstehen daraus mit `color-mix()`. Der Dunkelmodus vertauscht einfach, welche der beiden Farben hell und welche dunkel ist. Er folgt standardmässig `prefers-color-scheme` und lässt sich mit einem `data-theme`-Attribut auf dem `html`-Element erzwingen.
 
 Für die Anpassung genügen CSS-Variablen auf `:root`. Die wichtigsten sind `--ui-base`, `--ui-ink`, `--ui-accent` und die beiden Schriften, jeweils mit einer Variante für den Dunkelmodus. Der Akzent färbt aktivierte Elemente, primäre Buttons und Fokusringe, und die passende Textfarbe darauf wird automatisch nach Kontrast gewählt. Die Komponenten lesen nur die daraus abgeleiteten `--color-*`-Tokens, sodass sich eine eigene Palette nicht in jede Komponente einzeln eintragen lässt, sondern an einer Stelle gesetzt wird.
 
@@ -36,7 +36,7 @@ Das Design ist bewusst zurückhaltend: Ausser der Farbe für Fehler ist alles gr
 
 <h1>Komponenten</h1>
 
-Die Bibliothek deckt das ab, was eine typische Anwendung braucht:
+Die Bibliothek deckt das ab, was eine typische Anwendung braucht, unter anderem:
 
 - **Aktionen und Formulare:** Button, Link, Input, Textarea, Select, Checkbox, Switch, NumberStepper, FileInput und die Field-Familie für Labels, Beschreibungen und Fehlermeldungen.
 - **Auswahl:** Kalender, Zeit- und Farbwähler.
@@ -45,7 +45,7 @@ Die Bibliothek deckt das ab, was eine typische Anwendung braucht:
 - **Anzeige:** Cards, Tabellen mit Sortierung und Auswahl, Accordion, Avatar, Badge, Progress und Skeleton.
 - **Daten:** Stat, LineChart, BarChart, Steps und Numpad.
 
-Jede Komponente hat Props, die sich mit Svelte-5-Runes (`$props()`, `$bindable()`) und Snippets für Inhalte beschreiben lassen, und ist durchgehend mit TypeScript typisiert. Icons liefert die Bibliothek bewusst nicht mit: Jede `icon`-Prop nimmt eine beliebige Svelte-Komponente an, ich verwende <Link href="https://lucide.dev/">Lucide</Link>. Lucide ist auch die einzige Laufzeitabhängigkeit des Pakets, es liefert die internen Symbole wie den Ziehgriff. Alles andere ist selbst geschrieben.
+Jede Komponente hat Props, die sich mit Svelte-Runes (`$props()`, `$bindable()`) und Snippets für Inhalte beschreiben lassen, und ist durchgehend mit TypeScript typisiert. Icons liefert die Bibliothek bewusst nicht mit: Jede `icon`-Prop nimmt eine beliebige Svelte-Komponente an, ich verwende <Link href="https://lucide.dev/">Lucide</Link>. Auch sonst halte ich Laufzeitabhängigkeiten bewusst klein und schreibe die Bausteine selbst, statt fremde Pakete einzubinden.
 
 <figure>
 <img src="/images/posts/svelte-ui/daten.webp" width="2200" height="843" alt="Zwei Spalten mit denselben Komponenten, links hell und rechts dunkel: drei Kennzahlen zu Umsatz und verkauften Artikeln, eine Fortschrittsanzeige mit vier Schritten, ein Liniendiagramm des Umsatzverlaufs und ein Balkendiagramm mit Verkäufen pro Artikel." />
@@ -60,19 +60,15 @@ Wo der Browser etwas selbst kann, nutze ich das. Dialog und Drawer basieren auf 
 
 Jede Komponente hat in <Link href="https://storybook.js.org/">Storybook</Link> eine Story pro Prop und Zustand, und die Seite ist gleichzeitig die Dokumentation der Bibliothek. In der Werkzeugleiste lassen sich Hell- und Dunkelmodus sowie verschiedene Akzentfarben umschalten, so sieht man sofort, wie sich eine Komponente in einem anderen Design verhält.
 
-Neben den Ansichten gibt es Interaktionstests, die als Stories geschrieben sind und mit Vitest und Playwright in einem echten Browser laufen. Sie prüfen zum Beispiel, dass ein Dialog den Fokus zurückgibt, Escape ihn schliesst oder ein Select per Tastatur bedienbar ist. Das ergibt über 120 Tests, die zusammen mit Linting und Typprüfung bei jedem Push in GitHub Actions laufen. Die Storybook-Seite wird bei jeder Änderung auf `main` automatisch auf GitHub Pages veröffentlicht.
+Neben den Ansichten gibt es Interaktionstests, die als Stories geschrieben sind und mit Vitest und Playwright in einem echten Browser laufen. Sie prüfen zum Beispiel, dass ein Dialog den Fokus zurückgibt, Escape ihn schliesst oder ein Select per Tastatur bedienbar ist. Die Tests laufen zusammen mit Linting und Typprüfung bei jedem Push in GitHub Actions. Die Storybook-Seite wird bei jeder Änderung auf `main` automatisch auf GitHub Pages veröffentlicht.
 
 <h1>Veröffentlichung</h1>
 
-Eine neue Version entsteht über ein GitHub-Release: Der Workflow setzt die Version aus dem Tag, prüft die Typen und stellt das Paket mit Provenance auf npm bereit, wo ich es danach mit 2FA freigebe. Die Anwendungen binden die Bibliothek wie jedes andere Paket ein, importieren einmal `tokens.css` und optional `base.css` mit einem kleinen Reset sowie den Layout-Variablen und können danach die Komponenten verwenden.
+Eine neue Version entsteht über ein GitHub-Release: Der Workflow setzt die Version aus dem Tag, prüft die Typen und stellt das Paket mit Provenance auf npm bereit, wo ich es danach mit 2FA freigebe. Die Anwendungen binden die Bibliothek wie jedes andere Paket ein, importieren einmal `tokens.css` und optional `base.css` mit einem kleinen Reset sowie den Layout-Variablen und können danach die Komponenten verwenden. Den jeweils aktuellen Stand mit allen Versionen und Änderungen zeigen <Link href="https://www.npmjs.com/package/@noahbaumgartner/svelte-ui">npm</Link> und das <Link href="https://github.com/noahbaumgartner/svelte-ui">Repository</Link>.
 
 <h1>Einsatz in meinen Projekten</h1>
 
 Was ich in einem Projekt vermisse, baue ich in svelte-ui ein, und alle anderen Projekte profitieren davon.
 
-- **Dieses Portfolio** baut auf den Komponenten auf, die Navigation, Footer, Seitenabschnitte, Vorschaukarten, Lightbox, Inhaltsverzeichnis, Hell-/Dunkel-Umschalter und die Links in den Beiträgen stammen alle aus der Bibliothek. Im Portfolio bleibt nur die Komposition, die meine Inhalte kennt.
-- **<Link href="/posts/dinoo">Dinoo</Link>** ist die bisher grösste Anwendung auf svelte-ui: Dialoge, Drawer, Tabellen, Selects und Tabs bilden die Bedienung, und das Dashboard verwendet `Stat`, `LineChart` und `BarChart`. Dazu kommen die sortierbare Liste mit Ziehgriff für die Reihenfolge von Angebot und Druckvorlage, der `NumberStepper` für die Mengen und die `ActionBar` für die Aktionsleiste bei der Bestellung.
-
-<h1>Stand des Projekts</h1>
-
-Die Bibliothek ist in Version 0.2 veröffentlicht und im Alltag in zwei Projekten im Einsatz. Solange sie unter 1.0 ist, können sich Props noch ändern, und die Eckradien sind aktuell fest und noch nicht konfigurierbar. Als Nächstes möchte ich die Komponenten in weiteren Projekten einsetzen, damit sich zeigt, was noch fehlt, und die Dokumentation um Beispiele für ganze Seiten ergänzen.
+- **<Link href="/posts/portfolio">Mein Portfolio</Link>** baut auf den Komponenten auf, die Navigation, Footer, Seitenabschnitte, Vorschaukarten, Lightbox, Inhaltsverzeichnis, Hell-/Dunkel-Umschalter und die Links in den Beiträgen stammen alle aus der Bibliothek. Im Portfolio bleibt nur die Komposition, die meine Inhalte kennt.
+- **<Link href="/posts/dinoo">Dinoo</Link>** nutzt die Bibliothek besonders umfassend: Dialoge, Drawer, Tabellen, Selects und Tabs bilden die Bedienung, und das Dashboard verwendet `Stat`, `LineChart` und `BarChart`. Dazu kommen die sortierbare Liste mit Ziehgriff für die Reihenfolge von Angebot und Druckvorlage, der `NumberStepper` für die Mengen und die `ActionBar` für die Aktionsleiste bei der Bestellung.

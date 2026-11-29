@@ -14,7 +14,7 @@ category: project
     import { Link } from '@noahbaumgartner/svelte-ui';
 </script>
 
-Ein Freund von mir betreibt einen Bauernhof und wollte seine hofeigenen Produkte sowie weitere Angebote rund um den Betrieb online präsentieren. Da bisher keine eigene Webseite existierte, habe ich ihm angeboten, diese für ihn zu entwickeln.
+Ein Freund von mir wollte die hofeigenen Produkte seines Bauernhofs sowie weitere Angebote rund um den Betrieb online präsentieren. Da es noch keine eigene Webseite gab, habe ich ihm angeboten, diese für ihn zu entwickeln.
 
 <h1>Umsetzung</h1>
 
@@ -22,4 +22,4 @@ Mit möglichst geringem Aufwand eine Webseite zu erstellen, die trotzdem profess
 
 <h1>Inhalt der Webseite</h1>
 
-Die Webseite stellt die landwirtschaftlichen Produkte des Hofs vor, darunter Kalbfleisch, frische Hühnereier und Joghurt, und informiert über zusätzliche Angebote wie Reitstunden und Ponyreiten. Ein News-Bereich hält Besucher über das Hofleben auf dem Laufenden, eine Bildergalerie zeigt Eindrücke von Tieren und Produkten, und über die Kontaktseite kann der Hof direkt erreicht werden. Zusätzlich habe ich ein Google Business Profil eingerichtet, damit der Betrieb in der lokalen Suche besser gefunden wird.
+Die Webseite stellt die landwirtschaftlichen Produkte und zusätzlichen Angebote des Hofs vor, zum Start etwa Kalbfleisch, frische Hühnereier und Joghurt sowie Reitstunden und Ponyreiten. Ein News-Bereich hält Besucher über das Hofleben auf dem Laufenden, eine Bildergalerie zeigt Eindrücke von Tieren und Produkten, und über die Kontaktseite kann der Hof direkt erreicht werden. Zusätzlich habe ich ein Google Business Profil eingerichtet, damit der Betrieb in der lokalen Suche besser gefunden wird.

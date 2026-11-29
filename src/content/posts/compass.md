@@ -26,4 +26,4 @@ Damit die Anwendung auch bei vier Personen im Team konsistent blieb, hatten wir 
 
 <h1>Stand des Projekts</h1>
 
-Da es sich um ein Schulprojekt handelte, lief die Anwendung am Ende nur lokal und war nicht produktionsreif. Ob das Projekt von jemandem aus der Gruppe weitergeführt wird, ist mir nicht bekannt.
+Da es sich um ein Schulprojekt handelte, lief die Anwendung am Ende nur lokal und war nicht produktionsreif.
