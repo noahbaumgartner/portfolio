@@ -330,7 +330,7 @@
 		max-width: 1000px;
 		margin-block: 48px;
 		margin-inline: auto;
-		border-radius: 10px;
+		border-radius: var(--radius-lg);
 	}
 
 	.post-body :global(.post-img-wrap) {
@@ -340,7 +340,7 @@
 		max-width: 1000px;
 		margin-block: 48px;
 		margin-inline: auto;
-		border-radius: 10px;
+		border-radius: var(--radius-lg);
 		overflow: hidden;
 	}
 
@@ -366,6 +366,7 @@
 		height: 36px;
 		border: none;
 		border-radius: 50%;
+		corner-shape: round;
 		background-color: color-mix(in srgb, var(--color-surface) 70%, transparent);
 		-webkit-backdrop-filter: blur(8px);
 		backdrop-filter: blur(8px);
