@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 1080 1080" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
     <style>.bg{fill:black}.fg{fill:white}</style>
-    <rect class="bg" x="0" y="0" width="1080" height="1080" rx="200" ry="200"/>
+    <path class="bg" d="M0,360C0,50 50,0 360,0H720C1030,0 1080,50 1080,360V720C1080,1030 1030,1080 720,1080H360C50,1080 0,1030 0,720Z"/>
     <g class="fg" transform="matrix(1.676877,0,0,1.676877,-366.71904,-282.09498)">
         <g transform="matrix(314.110411,0,0,314.110411,330.343264,599.877984)">
             <path d="M0.083,-0L0.083,-0.543L0.249,-0.543L0.249,-0.447L0.233,-0.467L0.254,-0.467C0.277,-0.495 0.306,-0.519 0.34,-0.536C0.374,-0.553 0.413,-0.561 0.458,-0.561C0.516,-0.561 0.563,-0.544 0.597,-0.51C0.632,-0.476 0.649,-0.431 0.649,-0.374L0.649,-0L0.474,-0L0.474,-0.322C0.474,-0.354 0.467,-0.379 0.451,-0.396C0.436,-0.413 0.412,-0.421 0.38,-0.421C0.344,-0.421 0.315,-0.411 0.292,-0.39C0.269,-0.369 0.257,-0.342 0.257,-0.311L0.257,-0L0.083,-0Z" style="fill-rule:nonzero;fill:inherit"/>
